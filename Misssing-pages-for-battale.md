@@ -1,0 +1,61 @@
+- Prototype: GetHealth();
+    - Description: Helps with the hp but does not get called now.
+    - Pre condition: N/A 
+    - Post conditions: 
+    -  GetHealth returns m_Heath 
+- Prototype: Operator == (Hero & other);
+    - Description: The over loading operator that was put in for a test.
+    - Pre condition: N/A
+    - post condition: return m_Health == other.m_Health && m_Health == other.m_Health;
+- Prototype: getName(const char*) 
+    - Description: Gets the name from m_Name
+    - Pre condition: points to HeroName
+    - post condition: m_Name = HeroName;
+- Prototype: sayName()
+    - Description: prints the name out
+    - pre condition: N/A
+    - post condition: std:: cout's m_Name   
+   
+
+- Name: Stack
+    - Description: creates the teams 
+    - Base Class: N/A 
+    - Class Attributes:
+    - Name: mData[4]
+        - Description: is the arry
+        - type: Hero
+        - Range of Acceptable values: All Heros
+    - Name:mCount
+        - Description: is the index and points to the arry
+        - Type: int
+        - Range of Acceptable values: All Heros
+- Operation:
+    - Prototype:Top();
+        - Description: Tells me whats on top by pointing at it
+        - Pre condition:two heros will be put on
+        - Post condition: points at top
+     - Prototype:Pop();
+        - Description: Tells me if a hero dies
+        - Pre condition: two hero go on stack
+        - Post condition: pops off the dead one       
+    - Prototype:push();
+        - Description: pushes the heros on to the stack to fight
+        - Pre condition: two heros must be alive on oppesite teams
+        - Post condition: two fights are on the stack to fight~ these function does not get called
+     - Prototype:isEmpty();
+        - Description: Tells me if the stack has any heros on it
+        - Pre condition: checks to see if there are any heros on stack
+        - Post condition: if none it wll return True
+     - Prototype:isFull();
+        - Description: Tells me if the stack is full
+        - Pre condition: cheacks to see if the max number of heros is on the stack
+        - Post condition: if the max number it wll return True  
+- Name Game
+     - Description: calls the heros to fight
+     - base Class: N/A
+    - Attributes: 
+- Operation:
+    - Prototype: Battle(Hero*, Hero*, Hero*, Hero*);
+    - Description: Calls the fight function
+    - Pre condition: it see to the Heros getting ready to fight
+    - Post conditions: Show the results of the fights  
